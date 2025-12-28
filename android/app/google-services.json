@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773833347838",
+    "project_id": "fishtank-d35c2",
+    "storage_bucket": "fishtank-d35c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773833347838:android:715055ed10bd07b43a4baf",
+        "android_client_info": {
+          "package_name": "com.example.fish_tank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt8W5hwLlWYDdPg9hsocrvK739bRjBgjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
